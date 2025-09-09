@@ -1,0 +1,10 @@
+P1;Producto1;7060.0
+P2;Producto2;2316.0
+P3;Producto3;9079.0
+P4;Producto4;2515.0
+P5;Producto5;4262.0
+P6;Producto6;1017.0
+P7;Producto7;8592.0
+P8;Producto8;7259.0
+P9;Producto9;9383.0
+P10;Producto10;1164.0

@@ -33,16 +33,16 @@ public class GenerateInfoFiles {
 
 
     public static void createSalesManInfoFile(int salesmanCount) throws IOException {
-        String[] nombres = {"Carlos", "Ana", "Luis", "Maria", "Pedro", "Lucia"};
-        String[] apellidos = {"Perez", "Gomez", "Rodriguez", "Lopez", "Fernandez", "Martinez"};
+        String[] names = {"Carlos", "Ana", "Luis", "Maria", "Pedro", "Lucia"};
+        String[] lastnames = {"Perez", "Gomez", "Rodriguez", "Lopez", "Fernandez", "Martinez"};
 
         try (PrintWriter writer = new PrintWriter(new FileWriter("vendedores.txt"))) {
             for (int i = 1; i <= salesmanCount; i++) {
-                String tipoDoc = "CC";
+                String typeDoc = "CC";
                 long numDoc = 10000000L + random.nextInt(90000000);
-                String nombre = nombres[random.nextInt(nombres.length)];
-                String apellido = apellidos[random.nextInt(apellidos.length)];
-                writer.println(tipoDoc + ";" + numDoc + ";" + nombre + ";" + apellido);
+                String name = names[random.nextInt(names.length)];
+                String lastname = lastnames[random.nextInt(lastnames.length)];
+                writer.println(typeDoc + ";" + numDoc + ";" + name + ";" + lastname);
             }
         }
     }
