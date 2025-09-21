@@ -53,8 +53,8 @@ public class GenerateInfoFiles {
             writer.println("CC;" + id);
             for (int i = 1; i <= randomSalesCount; i++) {
                 String productId = "P" + (1 + random.nextInt(10)); 
-                int cantidad = 1 + random.nextInt(5);
-                writer.println(productId + ";" + cantidad + ";");
+                int cant = 1 + random.nextInt(5);
+                writer.println(productId + ";" + cant + ";");
             }
         }
     }
