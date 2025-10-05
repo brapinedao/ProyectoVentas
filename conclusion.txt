@@ -1,0 +1,12 @@
+Lo aprendido:
+   - Manipulación de archivos de texto en Java.
+   - Organización del código en clases y métodos reutilizables.
+
+Aplicaciones profesionales:
+   - Automatización de reportes de ventas y estadísticas.
+   - Generación de archivos CSV compatibles con Excel.
+
+Dificultades:
+   - Validar datos incoherentes o con errores.
+   - Manejar múltiples archivos de entrada simultáneamente.
+   - Ordenar y estructurar correctamente la salida de datos.
